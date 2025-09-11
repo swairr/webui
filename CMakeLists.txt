@@ -33,6 +33,7 @@ set(WEBUI_OUT_LIB_NAME "${WEBUI_DEFAULT_OUT_LIB_NAME}" CACHE STRING "Name of the
 set(SOURCE_FILES
     src/civetweb/civetweb.c
     src/webui.c
+    src/internal.c
 )
 if (APPLE)
     # enable macos webview
